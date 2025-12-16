@@ -1,0 +1,31 @@
+generate_news_task:
+  description: >
+    Conduct a thorough research about {topic}
+    Make sure you find any interesting and relevant information given
+    the year is 2024.
+  expected_output: >
+    A list with 4 websites of the most relevant information about {topic}
+  agent: news_agent
+
+webscraping_task:
+  description: >
+    Scrape the websitesfor the latest news and information
+  expected_output: >
+    Fully scraped websites with all important information
+  agent: webscraper_agent
+
+
+newswriting_task:
+  description: >
+    Write the news article to a file
+  expected_output: >
+    A fully fledged news article with the main topics, each with a full section of information.
+    Formatted as markdown without '```'
+  agent: newswrite_agent
+
+filegenerate_task:
+  description: >
+    Write the news article to a file
+  expected_output: >
+    A fully fledged news article with the main topics from previous tasks, into a file name news/{date}_news_article.md
+  agent: filegenerate_analyst
